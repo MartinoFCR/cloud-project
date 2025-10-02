@@ -1,0 +1,11 @@
+<button
+  [disabled]="disabled || loading"
+  (click)="handleClick()"
+  [ngClass]="{
+    'btn-primary': type === 'primary',
+    'btn-secondary': type === 'secondary',
+    'btn-danger': type === 'danger'
+  }"
+>
+  {{ loading ? loadingLabel : label }}
+</button>

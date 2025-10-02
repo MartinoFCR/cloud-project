@@ -1,0 +1,52 @@
+<div class="products-container">
+  <section class="client-selector">
+    <h2 class="subtitle">Seleccionar Tipo de Cliente</h2>
+    <select id="tipoCliente">
+      <option value="">Seleccione un tipo de cliente</option>
+      <option value="distribuidor">Distribuidor</option>
+      <option value="mayorista">Mayorista</option>
+      <option value="sala_belleza">Sala de Belleza</option>
+    </select>
+  </section>
+
+  <section class="buscar-producto">
+    <app-button
+      label="Buscar"
+      loadingLabel="Buscando..."
+      type="primary"
+      [loading]="isLoading"
+      (clicked)="onSearch()">
+    </app-button>
+  </section>
+
+  <section class="tabla-inventario">
+    <h2>Productos Seleccionados</h2>
+    <div class="tabla-container">
+      <table id="tablaProductos">
+        <thead>
+        <tr>
+          <th>Producto</th>
+          <th>Marca</th>
+          <th>Cantidad</th>
+          <th>Precio Unitario</th>
+          <th>Subtotal</th>
+          <th>Acciones</th>
+        </tr>
+        </thead>
+        <tbody>
+        <!-- Contenido dinámico -->
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="resumen">
+    <p><strong>Total productos:</strong> <span id="totalCantidad">0</span></p>
+    <p><strong>Total precio:</strong> $<span id="totalPrecio">0.00</span></p>
+  </section>
+
+  <section class="botones-acciones">
+    <button class="btn-informe" onclick="generarPDF()">Exportar a PDF</button>
+    <button class="btn-limpiar" onclick="limpiarCotizacion()">Limpiar</button>
+  </section>
+</div>
