@@ -1,0 +1,25 @@
+/* You can add global styles to this file, and also import other style files */
+:root{
+  --primaryColor: #FBFBFB;
+  --secondaryColor: #2374AB;
+  --tertiaryColor: #924F7E;
+  --primaryTextColor: #0F0F0F;
+  --secondaryTextColor: #D3D5D4;
+
+}
+
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%; /* Asegura que el body ocupe todo el ancho */
+  height: 100%; /* Asegura que el body ocupe toda la altura */
+  background: var(--secondaryColor);
+  box-sizing: border-box;
+  font-family: 'Arial', sans-serif;
+
+}
+a{
+  text-decoration: none;
+  color: inherit;
+}
